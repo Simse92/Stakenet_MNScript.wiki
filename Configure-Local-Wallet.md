@@ -7,7 +7,7 @@
 ***
 **Configuration**
 
-1. Create Masternode Private Key
+### 1. Create Masternode Private Key
 
 ```
 In your XSN QT wallet:
@@ -17,7 +17,7 @@ In your XSN QT wallet:
 
 <span style="color:red">**Note: The generated key will be used during the Masternode setup, so keep it handy.**</span>
 
-2. Get masternode outputs
+### 2. Get masternode outputs
 
 ```
 In your XSN QT wallet:
@@ -27,7 +27,7 @@ In your XSN QT wallet:
 
 <span style="color:red">**Note: The generated hash and index will be used in the next step.**</span>
 
-3. Create masternode.conf file
+### 3. Create masternode.conf file
 
     * Close the QT Wallet
     * Navigate to the wallet directory
@@ -51,4 +51,4 @@ In your XSN QT wallet:
     ```
     mn01 127.0.0.1:62583 93HaYBVUCYjEMeeH1Y4sBGLALQZE1Yc1K64xiqgX37tGBDQL8Xg 2bcd3c84c84f87eaa86e4e56834c92927a07f9e18718810b92e0d0324456a67c 0
     ```
-4. Finally the wallet can be started again
+### 4. Finally the wallet can be started again

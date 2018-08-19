@@ -1,7 +1,7 @@
 ### VPS - System Configuration
 ***
 
-**Precondition**
+**Prerequisite**
   - Ubuntu version 16.04
 
 ***

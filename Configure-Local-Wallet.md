@@ -1,6 +1,6 @@
 ### Local Wallet - Configuration
 
-**Preconditions**
+**Prerequisite**
 * Installed and synchronized qt-wallet
 * 15,000 XSN coins (per Masternode) on this wallet
 

@@ -66,7 +66,7 @@ In your XSN QT wallet:
   * Add the generated info in the following pattern
 
   ```
-  {masternode label} {vps address}:{port} {key from 1.} {hash from 2.} {index from 2.}
+  {masternode label} {vps address}:{port} {key from 4.} {hash from 5.} {index from 5.}
 
   ```
   <span style="color:darkgreen">**For example**</span>

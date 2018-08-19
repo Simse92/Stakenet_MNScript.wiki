@@ -6,7 +6,7 @@
 
 ***
 
-1. Connect to your server
+### 1. Connect to your server
 
 ```
 ssh root@{server_ip_address}
@@ -18,7 +18,7 @@ ssh root@{server_ip_address}
 ssh root@8.8.8.8
 ```
 
-2. Create a new user with the following command
+### 2. Create a new user with the following command
 
 ```
 adduser {username}
@@ -54,7 +54,7 @@ Enter the new value, or press ENTER for the default
 Is the information correct? [Y/n] y
 ```
 
-3. Add the user to group 'sudo' by entering
+### 3. Add the user to group 'sudo' by entering
 
 ```
 usermod -aG sudo {username}
@@ -66,7 +66,7 @@ usermod -aG sudo {username}
 usermod -aG sudo denon
 ```
 
-4. Then sign out with the root user and log in with the new created user. The output should look like this
+### 4. Then sign out with the root user and log in with the new created user. The output should look like this
 
 ```
 root@server:~# exit

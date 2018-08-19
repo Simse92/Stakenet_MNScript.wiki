@@ -29,31 +29,31 @@ In your XSN QT wallet:
 
 ### 3. Create masternode.conf file
 
-    * Close the QT Wallet
-    * Navigate to the wallet directory
+  * Close the QT Wallet
+  * Navigate to the wallet directory
 
-    ```
-    cd ~/.xsncore/
-    ```
-    * Make a backup of your masternode.conf file
+  ```
+  cd ~/.xsncore/
+  ```
+  * Make a backup of your masternode.conf file
 
-    ```
-    cp masternode.conf masternode.conf.bak
-    ```
-    * Edit the masternode.conf file
+  ```
+  cp masternode.conf masternode.conf.bak
+  ```
+  * Edit the masternode.conf file
 
-    ```
-    nano masternode.conf
-    ```
-    * Add the generated info in the following pattern
+  ```
+  nano masternode.conf
+  ```
+  * Add the generated info in the following pattern
 
-    ```
-    {masternode label} {vps address}:{port} {key from 1.} {hash from 2.} {index from 2.}
+  ```
+  {masternode label} {vps address}:{port} {key from 1.} {hash from 2.} {index from 2.}
 
-    ```
-    <span style="color:darkgreen">**For example**</span>
+  ```
+  <span style="color:darkgreen">**For example**</span>
 
-    ```
-    mn01 127.0.0.1:62583 93HaYBVUCYjEMeeH1Y4sBGLALQZE1Yc1K64xiqgX37tGBDQL8Xg 2bcd3c84c84f87eaa86e4e56834c92927a07f9e18718810b92e0d0324456a67c 0
-    ```
+  ```
+  mn01 127.0.0.1:62583 93HaYBVUCYjEMeeH1Y4sBGLALQZE1Yc1K64xiqgX37tGBDQL8Xg 2bcd3c84c84f87eaa86e4e56834c92927a07f9e18718810b92e0d0324456a67c 0
+  ```
 ### 4. Finally the wallet can be started again

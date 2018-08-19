@@ -1,19 +1,19 @@
 ### Masternode Setup
 ***
 
-1. Download the latest Masternode Install Script
+### 1. Download the latest Masternode Install Script
 
 ```
 wget https://raw.githubusercontent.com/Simse92/Stakenet_MNScript/master/stakenet_mninstaller.sh
 ```
 
-2. Execute the Masternode Install Script. Sudo is used for the installation of dependencies, firewall configuration and for creating a swap file.
+### 2. Execute the Masternode Install Script. Sudo is used for the installation of dependencies, firewall configuration and for creating a swap file.
 
 ```
 sudo bash stakenet_mninstaller.sh
 ```
 
-#### Enter your choice.
+#### 3. Enter your choice.
 
 To execute the full Masternode install, enter 1.
 

@@ -1,6 +1,6 @@
 Welcome to the Stakenet_MNScript wiki!
 
-Hilfe: https://github.com/carlosmmelo/XSN/wiki
 
-Test-VPS: 5.135.37.92
-### Hallo
+* <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Configure_Local_Wallet">**_this_**</a>
+* <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Configure_VPS">**_this_**</a>
+* <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Install_Masternode">**_this_**</a>

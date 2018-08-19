@@ -66,7 +66,9 @@ usermod -aG sudo {username}
 usermod -aG sudo denon
 ```
 
-### 4. Then sign out with the root user and log in with the new created user. The output should look like this
+### 4. Change user
+
+Then sign out with the root user and log in with the new created user. The output should look like this
 
 ```
 root@server:~# exit

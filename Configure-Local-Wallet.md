@@ -12,7 +12,7 @@
 ### 2. Request for your 15,000 XSN
 In your XSN QT wallet:
   - Go to the debug console within the wallet: "Tools" -> "Debug console"
-  - Input the following command and create an address: "getnewaddress "name" legacy"
+  - Create a address with the following command: "getnewaddress "name" legacy"
 
 ### 3. Send 15,000 XSN to the generated address
 

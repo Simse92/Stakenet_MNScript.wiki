@@ -31,20 +31,25 @@ In your XSN QT wallet:
 
     * Close the QT Wallet
     * Navigate to the wallet directory
+
     ```
     cd ~/.xsncore/
     ```
     * Make a backup of your masternode.conf file
+
     ```
     cp masternode.conf masternode.conf.bak
     ```
     * Edit the masternode.conf file
+
     ```
     nano masternode.conf
     ```
     * Add the generated info in the following pattern
+
     ```
     {masternode label} {vps address}:{port} {key from 1.} {hash from 2.} {index from 2.}
+
     ```
     <span style="color:darkgreen">**For example**</span>
 

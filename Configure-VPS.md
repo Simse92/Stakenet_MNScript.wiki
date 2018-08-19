@@ -34,7 +34,7 @@ Then enter a secure password. Skip entering name and phone information by pressi
 
 The console output should look like this..
 
->```
+```
 root@server:~# adduser denon
 Adding user `denon' ...
 Adding new group `denon' (1001) ...
@@ -68,7 +68,7 @@ usermod -aG sudo denon
 
 Then sign out with the root user and log in with the new created user. The output should look like this
 
->```
+```
 root@server:~# exit
 logout
 Connection to {server ip} closed.

@@ -15,7 +15,7 @@ In your XSN QT wallet:
   - Input the following command: "masternode genkey"
 ```
 
-<span style="color:red">**Note: The generated key will be used during the Masternode setup, so keep it handy.**</span>
+<span style="color:red">**Note: The generated key will be used during the Masternode setup, so keep it handy (Keyword: Masternode GEN Key).**</span>
 
 ### 2. Get masternode outputs
 

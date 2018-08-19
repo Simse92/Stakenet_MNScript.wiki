@@ -13,7 +13,7 @@ wget https://raw.githubusercontent.com/Simse92/Stakenet_MNScript/master/stakenet
 sudo bash stakenet_mninstaller.sh
 ```
 
-### 3. Enter your choice.
+### 3. Enter your choice
 
 To execute the full Masternode install, enter 1.
 

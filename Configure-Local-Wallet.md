@@ -10,9 +10,12 @@
 ### 1. The wallet must be <u>_completely_</u> synchronized!
 
 ### 2. Request for your 15,000 XSN
+
+```
 In your XSN QT wallet:
   - Go to the debug console within the wallet: "Tools" -> "Debug console"
   - Create a address with the following command: "getnewaddress "name" legacy"
+```
 
 ### 3. Send 15,000 XSN to the generated address
 

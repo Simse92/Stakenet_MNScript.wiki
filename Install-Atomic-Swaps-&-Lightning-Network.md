@@ -19,10 +19,7 @@ sudo bash stakenet_lninstaller.sh
 ### 3. Enter your choice
 
 To execute the full setup install, enter 1.
-
-**Important \n
-BLA**
-
+_Important: For a clean installation, all XSN, Litecoin Wallets, Lightning daemons will be deleted._
 ---
 To start the Lightning daemons, enter 2.
 

@@ -20,7 +20,7 @@ sudo bash stakenet_lninstaller.sh
 
 To execute the full setup install, enter 1.
 
-**Important
+**Important \n
 BLA**
 
 ---

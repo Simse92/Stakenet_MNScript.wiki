@@ -13,13 +13,20 @@ wget https://raw.githubusercontent.com/Simse92/Stakenet_MNScript/master/stakenet
 sudo bash stakenet_lninstaller.sh
 ```
 
+**While the dots at the end of a step (for example "Installing dependencies.." or "Waiting on wallet..") are blinking, a task is executed in the background. <span style="color:red">_This may take a while_</span> depending on how up-to-date Ubuntu is and the resources of the VPS. If something fails during the install it will be printed on the console.**
+
+
 ### 3. Enter your choice
 
 To execute the full setup install, enter 1.
 
-**While the dots at the end of a step (for example "Installing dependencies.." or "Waiting on wallet..") are blinking, a task is executed in the background. <span style="color:red">_This may take a while_</span> depending on how up-to-date Ubuntu is and the resources of the VPS. If something fails during the install it will be printed on the console.**
+**Important
+
+**
 
 ---
 To start the Lightning daemons, enter 2.
 
+**
+**
 

@@ -7,3 +7,6 @@ Our goal was to make the setup of Masternodes as easy and trivial as possible. I
 1. Full XSN masternode install and update script
   * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Masternode guide">**Masternode guide**</a>
 
+2. Full XSN lightning network install and configuration script
+  * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Lightning guide">**Lightning guide**</a>
+

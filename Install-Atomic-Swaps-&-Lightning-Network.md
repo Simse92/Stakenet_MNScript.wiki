@@ -19,10 +19,15 @@ sudo bash stakenet_lninstaller.sh
 ### 3. Enter your choice
 
 To execute the full setup install, enter 1.
-_Important: For a clean installation, all XSN, Litecoin Wallets, Lightning daemons will be deleted._
+
+**Important:** 
+
+_For a clean installation, all XSN or Litecoin Wallets and Lightning daemons are stopped and deleted. Make sure that there are no coins on the wallets._
+
 ---
 To start the Lightning daemons, enter 2.
 
-**
-**
+**Important:** 
 
+_All Lightning daemons and simulation processes start in the background and persist beyond the ssh session.
+All important information of the processes is written in debug files._

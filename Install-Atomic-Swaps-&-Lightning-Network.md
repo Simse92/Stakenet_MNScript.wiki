@@ -31,3 +31,5 @@ To start the Lightning daemons, enter 2.
 
 _All Lightning daemons and simulation processes start in the background and persist beyond the ssh session.
 All important information of the processes is written in debug files._
+
+>During the installation, the blockchains will be synchronized. This may take some time. For a better overview, the current status is displayed live.

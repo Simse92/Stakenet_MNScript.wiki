@@ -2,3 +2,6 @@ Our goal was to make the setup of the XSN Lightning Network as easy and trivial 
 
 1. Configure your remote VPS (Ubuntu)
   * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Configure-VPS">**Configure VPS**</a>
+
+3. Download and start our Lightning script
+  * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Install Atomic Swaps & Lightning Network">**Install Atomic Swaps & Lightning Network**</a>

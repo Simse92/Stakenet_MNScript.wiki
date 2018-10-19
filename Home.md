@@ -4,11 +4,6 @@ We developed a script that offers an easy way to install, setup and maintain you
 
 Our goal was to make the setup of Masternodes as easy and trivial as possible. In case we missed to add something or you have feedback to the script, you can communicate with us in the support channel of the official <a href="https://discord.gg/h5Ra6Ub">**XSN Discord**</a>.
 
-1. Configure your local wallet (Windows, Mac or Linux)
-  * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Configure-Local-Wallet">**Configure Local Wallet**</a>
+1. Full XSN masternode install and update script
+  * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Masternode script">**Masternode script**</a>
 
-2. Configure your remote VPS (Ubuntu)
-  * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Configure-VPS">**Configure VPS**</a>
-
-3. Download and start our Masternode script
-  * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Install-Masternode">**Install Masternode**</a>

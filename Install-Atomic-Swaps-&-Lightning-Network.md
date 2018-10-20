@@ -33,3 +33,6 @@ _All Lightning daemons and simulation processes start in the background and pers
 All important information of the processes is written in debug files._
 
 >During the installation, the blockchains will be synchronized. This may take some time. For a better overview, the current status is displayed live.
+
+---
+To view the current status of the wallets and Lightning network, enter 3.

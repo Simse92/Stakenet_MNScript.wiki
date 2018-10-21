@@ -66,7 +66,14 @@ usermod -aG sudo {username}
 usermod -aG sudo denon
 ```
 
-### 4. Change user
+### 4. Update the system from the Ubuntu package repository. Once you enter the command, Press Y and Enter to install the packages.
+
+```
+apt update
+apt upgrade
+```
+
+### 5. Change user
 
 Then sign out with the root user and log in with the new created user. The output should look like this
 

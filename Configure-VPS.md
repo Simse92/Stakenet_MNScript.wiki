@@ -2,7 +2,7 @@
 ***
 
 **Prerequisite**
-  - Ubuntu version 16.04 64bit
+  - Ubuntu version 16.04 or 18.04 64bit
 
 ***
 

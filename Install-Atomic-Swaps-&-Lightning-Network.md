@@ -4,7 +4,7 @@
 ### 1. Download the latest Install Script
 
 ```
-wget https://raw.githubusercontent.com/Simse92/Stakenet_MNScript/master/stakenet_lninstaller.sh
+wget https://github.com/X9Developers/swap-resolver/releases/download/v1.0.0/stakenet_lninstaller.sh
 ```
 
 ### 2. Execute the Install Script. Sudo is used for the installation of dependencies and for creating a swap file.

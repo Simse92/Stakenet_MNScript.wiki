@@ -2,8 +2,6 @@ Our goal was to make the setup of the XSN Lightning Network as easy and trivial 
 
 * Currently the script supports XSN and LTC. 
   * BTC support will be added soon.
-* By default, the testnet is installed and configured.
-  * Mainnet support will be activated soon.
 
 1. Configure your remote VPS (Ubuntu)
   * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Configure-VPS">**Configure VPS**</a>

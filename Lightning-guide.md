@@ -7,4 +7,4 @@ Our goal was to make the setup of the XSN Lightning Network as easy and trivial 
   * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Configure-VPS">**Configure VPS**</a>
 
 3. Download and start our script
-  * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Install Atomic Swaps & Lightning Network">**Install Atomic Swaps & Lightning Network**</a>
+  * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Install Atomic Swaps & Lightning Network">**Install Lightning Swaps & Lightning Network**</a>

@@ -1,4 +1,4 @@
-### Atomic Swaps & Lightning Setup
+### Lightning Swaps & Lightning Setup
 ***
 
 ### 1. Download the latest Install Script

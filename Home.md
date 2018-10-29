@@ -5,6 +5,6 @@ We have developed scripts that offers an easy way to install, setup and maintain
 1. Full XSN Masternode install and update script
   * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Masternode guide">**Masternode guide**</a>
 
-2. Full XSN Lightning Network / Atomic Swaps install and configuration script
+2. Full XSN Lightning Network / Lightning Swaps install and configuration script
   * <a href="https://github.com/Simse92/Stakenet_MNScript/wiki/Lightning guide">**Lightning guide**</a>
 
